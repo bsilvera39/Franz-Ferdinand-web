@@ -23,7 +23,7 @@ header a {
 
 /* HERO (imagen principal) */
 .hero {
-    background-image: url('https://c.files.bbci.co.uk/b4e6/live/8c1dcb50-b980-11ef-b092-b1cccc33a085.jpg');
+    background-image: url('img/franzferdinand.jpg');
     background-size: cover; /* cubre toda la sección */
     background-position: center;
     height: 90vh;
